@@ -120,4 +120,4 @@ function add(){
 ```
 ## Autor
 
-- Frontend Mentor - [@Maxwell-Santos](https://www.frontendmentor.io/profile/Maxwell-Santos)
+- GitHub - [@Maxwell-Santos](https://github.com/Maxwell-Santos)
